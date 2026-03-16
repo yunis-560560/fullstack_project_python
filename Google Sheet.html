@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="Google Sheet.css">
+  <title>Student Course Registration</title>
+</head>
+<body>
+    <div class="container">
+        <form method="post" action="https://script.google.com/macros/s/AKfycbxpZGyYWgq6VWVab-eHJDwbeF6BhYrD8VOM-YH-iUcZ2pFdFnqN_Dl39gjHbYlRazRy0g/exec" name="contact-form">
+          <h4>STUDENT REGISTRATION FORM</h4>
+      
+          <div class="form-columns">
+            <!-- Left Column -->
+            <div class="column">
+              <label>First Name:</label>
+              <input type="text" name="firstName" placeholder="First Name" required>
+
+              <label>Last Name:</label>
+              <input type="text" name="lastName" placeholder="Last Name" required>
+
+              <label>Personal Gmail:</label>
+              <input type="email" name="email" placeholder="Personal Gmail" required>
+
+              <label>Phone Number:</label>
+              <input type="tel" name="phone" placeholder="Phone Number (10 digits)" pattern="[0-9]{10}" required>
+
+              <label>Nationality:</label>
+              <input type="text" name="nationality" placeholder="Nationality" required>
+
+              <label>Aadhar Number:</label>
+              <input type="number" name="aadharNumber" placeholder="Aadhar Number" required>
+
+              <label>City:</label>
+              <input type="text" name="city" placeholder="City" required>
+
+              <label>Address:</label>
+              <input type="text" name="address" placeholder="Address" required>
+
+              <label>Pin Number:</label>
+              <input type="number" name="pinNumber" placeholder="Pin Number" required>
+      
+              <label>Gender:</label>
+              <label><input type="radio" name="gender" value="Male" required> Male</label>
+              <label><input type="radio" name="gender" value="Female"> Female</label>
+              <label><input type="radio" name="gender" value="Other"> Other</label>
+      
+              <label>Date of Birth:</label>
+              <input type="date" name="dob" required>
+
+              <label>Father Name:</label>
+              <input type="text" name="fatherName" placeholder="Father's Name" required>
+
+              <label>Father Occupation:</label>  
+              <input type="text" name="fatherOccupation" placeholder="Father's Occupation" required>
+
+              <label>Annual Income:</label>
+              <input type="number" name="annualIncome" placeholder="Annual Income" required>
+            </div>
+      
+            <!-- Right Column -->
+            <div class="column">
+              <label>Mother Name:</label>
+              <input type="text" name="motherName" placeholder="Mother's Name" required>
+
+              <label>Mother Occupation:</label>
+              <input type="text" name="motherOccupation" placeholder="Mother's Occupation" required>
+
+              <label>School Name:</label>
+              <input type="text" name="schoolName" placeholder="School Name" required>
+
+              <label>School Percentage (%):</label>
+              <input type="number" step="0.01" name="schoolMarks" placeholder="School Percentage (%)" required>
+
+              <label>Upload 10th Marks Sheet:</label>
+              <input type="file" name="1oth-marks-sheet" accept=".pdf,.jpg,.jpeg,.png" required>
+
+              <label>Intermediate College Name:</label>
+              <input type="text" name="interCollege" placeholder="Intermediate College Name" required>
+
+              <label>Intermediate Percentage (%):</label>
+              <input type="number" step="0.01" name="interMarks" placeholder="Intermediate Percentage (%)" required>
+
+              <label>Upload Intermediate Marks Sheet:</label>
+              <input type="file" name="interMarksSheet" accept=".pdf,.jpg,.jpeg,.png" required>
+      
+              <label>Disability:</label>
+              <label><input type="radio" name="diasability" value="Yes" required> Yes</label>
+              <label><input type="radio" name="diasability" value="No"> No</label>
+              <label><input type="radio" name="diasability" value="Other"> Other</label>
+
+              <label>EAMCET RANK:</label>
+              <input type="number" name="eamcetRank" placeholder="EAMCET Rank" required>
+
+              <label>JEE Mains Rank:</label>
+              <input type="number" name="jeemainsRank" placeholder="JEE Mains Rank" required>
+            
+              <label>Choose a Course:</label>
+              <select name="course" required>
+                <option value="">-- Select Course --</option>
+                <option value="Computer Science And Engineering">Computer Science And Engineering</option>
+                <option value="Computer Science And Artificial Intelligence">Computer Science And Artificial Intelligence</option>
+                <option value="Computer Science And Artificial Intelligence & Machine Learning">Computer Science And Artificial Intelligence & Machine Learning</option>
+                <option value="Computer Science And Cyber Security">Computer Science And Cyber Security</option>
+                <option value="Computer Science And System Engineering">Computer Science And System Engineering</option>
+                <option value="Computer Science And Data Science">Computer Science And Data Science</option>
+                <option value="Computer Science And Business System">Computer Science And Business System</option>
+                <option value="Electrical and Electronics Engineering">Electrical and Electronics Engineering</option>
+                <option value="Electronics and Communication Engineering">Electronics and Communication Engineering</option>
+                <option value="Electronics and Instrumentation Engineering">Electronics and Instrumentation Engineering</option>
+                <option value="Internet of Things">Internet of Things</option>
+                <option value="Mechanical Engineering">Mechanical Engineering</option>
+                <option value="Civil Engineering">Civil Engineering</option>
+                <option value="Agriculture">Agriculture</option>
+                <option value="Diploma">Diploma</option>
+                <option value="Degree">CDegree</option>
+                <option value="Pharmacy">Pharmacy</option>
+                <option value="Master of Business Administration">Master of Business Administration</option>
+              </select>
+            </div>
+          </div>
+      
+          <input type="submit" value="Submit" id="submit">
+        </form>
+      </div>      
+</body>
+</html>
